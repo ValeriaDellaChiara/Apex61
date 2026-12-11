@@ -45,7 +45,7 @@ export const tracks: Track[] = [
     imageUrl: '/pomposa.png',
     imageWidth: '400px',
     imageHeight: '250px',
-    pricing: { individual: 500, group: 350 }
+    pricing: { individual: 500, group: 300 }
   },
   {
     id: 'mugello',
@@ -67,7 +67,7 @@ export const tracks: Track[] = [
     imageUrl: '/cremona.png',
     imageWidth: '400px',
     imageHeight: '250px',
-    pricing: { individual: 700, group: 400 }
+    pricing: { individual: 850, group: 450 }
   },
   {
     id: 'vallelunga',
@@ -78,6 +78,6 @@ export const tracks: Track[] = [
     imageUrl: '/Vallelunga.png',
     imageWidth: '400px',
     imageHeight: '250px',
-    pricing: { individual: 800, group: 450 }
+    pricing: { individual: 900, group: 450 }
   },
 ];

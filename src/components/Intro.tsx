@@ -2,7 +2,7 @@ import { Check } from 'lucide-react';
 
 export function Intro() {
   return (
-    <section id="intro" className="py-12 bg-black">
+    <section id="intro" className="py-8 bg-black">
       <div className="max-w-3xl mx-auto px-4 text-center">
         <p className="text-white/80 text-sm mb-3">I nostri corsi sono aperti a</p>
         <div className="flex flex-wrap justify-center gap-3 mb-4">

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { ChevronDown } from 'lucide-react';
 
 const heroImages = [
@@ -20,7 +20,14 @@ export function Hero() {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      const headerOffset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
     }
   };
 
@@ -46,7 +53,7 @@ export function Hero() {
         <h1 className="text-6xl md:text-8xl font-black text-white mb-8 tracking-tighter drop-shadow-2xl italic">
            <span className="text-red-600"></span>
         </h1>
-        <div className="space-y-4 mb-12">
+        <div className="space-y-4">
           <p className="text-2xl md:text-3xl text-white font-bold tracking-[0.2em] uppercase">
             Guida. Impara. Migliora.
           </p>
@@ -54,15 +61,6 @@ export function Hero() {
             Vivi l'adrenalina della pista con un vero campione, qualunque sia il tuo livello
           </p>
         </div>
-        <button
-          onClick={() => scrollToSection('courses')}
-          className="bg-red-600 hover:bg-red-500 text-white px-10 py-4 rounded-xl text-lg font-bold tracking-widest transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_rgba(220,38,38,0.5)] group"
-        >
-          <span className="flex items-center gap-2">
-            SCOPRI I NOSTRI CORSI
-            <ChevronDown className="group-hover:translate-y-1 transition-transform" />
-          </span>
-        </button>
       </div>
 
       <button

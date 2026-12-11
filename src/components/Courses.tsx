@@ -5,8 +5,18 @@ import { tracks } from '../data/tracks';
 export function Courses() {
   const [selectedTrack, setSelectedTrack] = useState(tracks[0]);
 
-  const scrollToContact = () => {
-    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      const headerOffset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
+    }
   };
 
   const currentPricing = selectedTrack.pricing || { individual: 450, group: 220 };
@@ -24,9 +34,16 @@ export function Courses() {
 
   return (
     <section id="courses" className="py-8 bg-black">
-      <div className="max-w-5xl mx-auto px-4">
-        <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-8">
-          I Nostri Corsi
+      <div className="max-w-5xl mx-auto px-4 text-center">
+        <button
+          onClick={() => scrollToSection('calendar')}
+          className="inline-flex items-center bg-zinc-900 hover:bg-red-600 text-white/80 hover:text-white px-6 py-2.5 rounded-full text-sm font-bold tracking-widest transition-all duration-300 border border-white/10 hover:border-red-600 mb-8"
+        >
+          VEDI IL CALENDARIO 2027
+        </button>
+
+        <h2 className="text-4xl md:text-5xl font-bold text-white mb-8">
+          Piste disponibili per i corsi
         </h2>
 
         <div className="mb-12">
@@ -128,41 +145,14 @@ export function Courses() {
           </div>
 <div className="mt-8 text-center">
           <button
-            onClick={scrollToContact}
+            onClick={() => scrollToSection('contact')}
             className="bg-red-600 hover:bg-red-500 text-white px-8 py-3 rounded-lg font-semibold text-sm transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-red-600/50"
           >
             PRENOTA ORA
           </button>
         </div>
-         <div className="border-t border-zinc-800 pt-6">
-  <div className="inline-block">
-    <div className="flex items-start justify-center gap-2">
-  
-      <div className="text-center">
-        <h4 className="text-white font-semibold mb-2 text-lg">
-          Pacchetti Speciali
-        </h4>
-
-        <p className="text-white/70 text-base mb-4 max-w-sm">
-          Vuoi vivere più giornate in pista? Abbiamo pacchetti speciali a prezzo agevolato.
-        </p>
-
-        <button
-          onClick={scrollToContact}
-          className="text-red-600 hover:text-red-500 text-base font-semibold transition-all duration-200 hover:scale-105"
-        >
-          CONTATTACI PER MAGGIORI INFO
-        </button>
-
       </div>
-
     </div>
-  </div>
-</div>
-        </div>
-
-      
-      </div>
-    </section>
+  </section>
   );
 }

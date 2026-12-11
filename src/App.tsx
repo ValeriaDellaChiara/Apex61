@@ -1,7 +1,7 @@
-import React from 'react';
 import { Hero } from './components/Hero';
 import { Intro } from './components/Intro';
 import { Courses } from './components/Courses';
+import { Calendar } from './components/Calendar';
 import { Instructor } from './components/Instructor';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
@@ -15,6 +15,7 @@ function App() {
       <Hero />
       <Intro />
       <Courses />
+      <Calendar />
       <Instructor />
       <Contact />
       <Footer />
