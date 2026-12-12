@@ -36,7 +36,7 @@ export function Footer() {
                 className="flex items-center justify-center text-white/70 hover:text-red-600 transition-colors"
               >
                 <Phone className="mr-2" size={16} />
-                <span className="text-sm">+39 334 581 3761</span>
+                <span className="text-sm">+39 353 434 2524</span>
               </a>
             </div>
           </div>
