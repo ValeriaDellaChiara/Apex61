@@ -10,7 +10,7 @@ export function Contact() {
 
         <div className="flex flex-col items-center space-y-8">
           <a
-            href="https://wa.me/393345813761?text=Ciao,%20vorrei%20informazioni%20sui%20corsi%20di%20guida%20in%20pista"
+            href="https://wa.me/393534342524?text=Ciao,%20vorrei%20informazioni%20sui%20corsi%20di%20guida%20in%20pista"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full bg-gradient-to-r from-green-600 to-green-700 hover:from-green-500 hover:to-green-600 p-8 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-green-600/50"
@@ -37,7 +37,7 @@ export function Contact() {
                 <span className="break-all">Apex61ridingschool@gmail.com</span>
               </a>
               <a
-                href="tel:+393345813761"
+                href="tel:+393534342524"
                 className="flex items-center text-white/80 hover:text-red-600 transition-colors"
               >
                 <Phone className="mr-3 flex-shrink-0" size={20} />
