@@ -61,7 +61,7 @@ export function Calendar() {
 
   const getWhatsAppLink = (entry: CalendarEntry) => {
     const message = `Ciao, vorrei avere informazioni per il corso del ${entry.displayDate} a ${entry.trackName}`;
-    return `https://wa.me/393345813761?text=${encodeURIComponent(message)}`;
+    return `https://wa.me/393534342524?text=${encodeURIComponent(message)}`;
   };
 
   return (
