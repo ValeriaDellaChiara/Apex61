@@ -329,6 +329,50 @@ export const calendarData: CalendarEntry[] = [
   },
   // Agosto
   {
+    id: '10-12-aug-2027-misano',
+    date: new Date(2027, 8, 10-12),
+    displayDate: '10-12 Agosto 2027',
+    trackId: 'misano',
+    trackName: 'Misano',
+    location: 'Misano Adriatico, Rimini',
+    notes: 'POSSIBILITA PACCHETTO INTERO'
+  },
+  {
+    id: '13-15-aug-2027-misano',
+    date: new Date(2027, 8, 13-15),
+    displayDate: '13-15 Agosto 2027',
+    trackId: 'misano',
+    trackName: 'Misano',
+    location: 'Misano Adriatico, Rimini',
+    notes: 'POSSIBILITA PACCHETTO INTERO'
+  },
+  {
+    id: '16-18-aug-2027-misano',
+    date: new Date(2027, 8, 16-18),
+    displayDate: '16-18 Agosto 2027',
+    trackId: 'misano',
+    trackName: 'Misano',
+    location: 'Misano Adriatico, Rimini',
+    notes: 'POSSIBILITA PACCHETTO INTERO'
+  },{
+    id: '30-1-jul-2027-mugello',
+    date: new Date(2027, 6, 30-1),
+    displayDate: '30-1 Luglio 2027',
+    trackId: 'mugello',
+    trackName: 'Mugello',
+    location: 'Scarperia, Firenze',
+    notes: 'POSSIBILITA PACCHETTO INTERO'
+  },
+  {
+    id: '1-3-oct-2027-mugello',
+    date: new Date(2027, 10, 1-3),
+    displayDate: '1-3 Ottobre 2027',
+    trackId: 'mugello',
+    trackName: 'Mugello',
+    location: 'Scarperia, Firenze',
+    notes: 'POSSIBILITA PACCHETTO INTERO'
+  },
+  {
     id: 'aug-6-mugello',
     date: new Date(2027, 7, 6),
     displayDate: 'Venerdì 6 Agosto',
